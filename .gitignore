@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local runtime data / model artifacts
+data/raw/
+data/processed/knowledge_rag/*
+!data/processed/knowledge_rag/README.txt
+*.pt
+*.pth
+*.onnx
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
