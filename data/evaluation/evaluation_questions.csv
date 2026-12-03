@@ -1,0 +1,11 @@
+id,question,topic,retrieval_relevant_0_or_1,answer_grounded_0_or_1,notes
+Q01,What are the four components of an aviation Safety Management System (SMS)?,SMS components,,,
+Q02,ما المقصود بسياسة وأهداف السلامة (Safety Policy and Objectives)؟,Safety policy,,,
+Q03,What is Safety Risk Management in an SMS?,Safety risk management,,,
+Q04,ما الفرق بين Hazard وRisk في سلامة الطيران؟,Hazard vs risk,,,
+Q05,How are safety risks assessed using severity and likelihood?,Risk assessment,,,
+Q06,What is Safety Assurance and what does it monitor?,Safety assurance,,,
+Q07,Explain Safety Performance Indicators (SPIs) and safety targets.,Safety performance,,,
+Q08,ما دور Safety Promotion في نظام إدارة السلامة؟,Safety promotion,,,
+Q09,How do safety training and communication support an SMS?,Training and communication,,,
+Q10,What is the purpose of hazard identification and safety reporting?,Hazard identification,,,
