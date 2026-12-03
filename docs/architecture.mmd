@@ -1,0 +1,11 @@
+flowchart LR
+    U[User] --> UI[Streamlit Chat UI]
+    UI --> API[FastAPI /query]
+    API --> RAG[RAG Pipeline]
+    RAG --> EMB[BGE-M3 Embeddings<br/>CPU]
+    EMB --> CH[(Chroma Knowledge Base<br/>1,014 chunks)]
+    CH --> RAG
+    RAG --> OLL[Ollama API<br/>Qwen2.5 1.5B / CPU]
+    OLL --> RAG
+    RAG --> API
+    API --> UI
