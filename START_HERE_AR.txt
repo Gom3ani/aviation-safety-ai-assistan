@@ -1,0 +1,8 @@
+ابدأ من هنا:
+1) شغّل Ollama على Windows باستخدام START_OLLAMA_FOR_WSL.ps1 واترك النافذة مفتوحة.
+2) افتح WSL في هذا المجلد.
+3) نفّذ: chmod +x run_wsl.sh && ./run_wsl.sh
+4) افتح http://localhost:8501
+5) API docs: http://localhost:8000/docs
+
+للتفاصيل الكاملة افتح README_AR.md.
