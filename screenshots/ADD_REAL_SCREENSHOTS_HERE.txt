@@ -1,0 +1,1 @@
+After running the app, save genuine screenshots here: chat answer with sources, API docs, health response, and notebook evaluation. Do not use mock screenshots in the final submission.
